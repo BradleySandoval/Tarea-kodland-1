@@ -1,0 +1,22 @@
+meme_dict = {
+            "CRINGE": "Algo excepcionalmente raro o embarazoso",
+            "LOL": "Una respuesta común a algo gracioso",
+            "BOOMER": "Tuu!",
+            "CHILL": "Para referirse a tranquilidad o relax",
+            "RANDOM": "Algo sin sentido al contexto en el que se encuentra"
+            }
+
+print("Hola viejito! quieres aprender palabras raras que dicen    los jovenes??")
+word = input("Escribe una palabra que no entiendas (¡con mayúsculas!): ")
+
+while True:
+    
+    if word in meme_dict.keys():
+        for i in meme_dict.keys():
+            if i == word:
+                print(meme_dict[i])
+
+                
+        word = input("Escribe otra palabra que no entiendas (¡con mayúsculas!): ")
+    else:
+        word = input("Palabra no encontrada, puedes escribirla otra? (¡con mayúsculas!): ")
